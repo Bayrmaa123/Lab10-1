@@ -1,0 +1,498 @@
+2026.05.05 14:31:04 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\OneDrive\Documents\Lab10-1' for client Visual Studio Code 1.118.1.
+2026.05.05 14:31:04 INFO  Memory monitor started
+2026.05.05 14:31:09 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.05 14:31:11 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:15 WARN  no build tool detected in workspace 'C:\Users\User\OneDrive\Documents\Lab10-1'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.05.05 14:31:15 WARN  Build server is not auto-connectable.
+2026.05.05 14:31:16 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java
+2026.05.05 14:31:16 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:49: error: unmappable character (0x81) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:54: error: unmappable character (0x81) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                   ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:59: error: unmappable character (0x81) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                                    ^
+2026.05.05 14:31:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+May 05, 2026 2:31:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+May 05, 2026 2:31:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+2026.05.05 14:31:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+May 05, 2026 2:31:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.05.05 14:31:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:21 INFO  time: code lens generation in 5.58s
+2026.05.05 14:31:28 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:32 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:31:32 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+May 05, 2026 2:31:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18
+2026.05.05 14:31:33 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:32:30 INFO  no build target found for c:\Users\User\OneDrive\Documents\Lab10-1\BankAccount.java. Using fallback presentation compiler.
+2026.05.05 14:32:30 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x81) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x81) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                   ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x81) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                ^
+2026.05.05 14:32:30 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                                    ^
+2026.05.05 14:32:30 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:32:30 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:32:30 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:32:30 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:11 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:11 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:11 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:14 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:14 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x81) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x81) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                   ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x81) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                                    ^
+2026.05.05 14:36:14 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:15 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:15 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:15 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:15 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:15 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x81) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x81) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                   ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x81) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                                    ^
+2026.05.05 14:36:16 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:23 INFO  no build target found for c:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation.java. Using fallback presentation compiler.
+2026.05.05 14:36:23 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:49: error: unmappable character (0x81) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:49: error: unmappable character (0x8D) for encoding windows-1252
+        // 3 х�?р�?гл�?гч үү�?г�?х
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:54: error: unmappable character (0x81) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                ^
+2026.05.05 14:36:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                   ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:54: error: unmappable character (0x8D) for encoding windows-1252
+        // Ур�?галуудыг �?хлүүл�?х
+                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:59: error: unmappable character (0x81) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:59: error: unmappable character (0x8D) for encoding windows-1252
+        // Х�?�?�?г 1-ийн дагуу �?нд join() ашиглахгүй тул 
+                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                  ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x81) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                              ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java:60: error: unmappable character (0x8D) for encoding windows-1252
+        // үнд�?�?н thread балан�?ыг гүйлг�?�? дуу�?ахаа�? өмнө х�?вл�?х магадлалтай.
+                                                                                                    ^
+2026.05.05 14:36:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+2026.05.05 14:36:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+May 05, 2026 2:36:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 69
+2026.05.05 14:36:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+2026.05.05 14:36:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+2026.05.05 14:36:24 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java
+2026.05.05 14:36:24 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation1.java. Using fallback presentation compiler.
+2026.05.05 14:36:39 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java
+2026.05.05 14:36:39 WARN  Running javac-semanticdb failed for file:///C:/Users/User/OneDrive/Documents/Lab10-1/BankSimulation2.java. Output:
+
+2026.05.05 14:36:39 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:40 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:40 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:39 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:40 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:46 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:46 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:46 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:46 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:46 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:47 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+2026.05.05 14:36:47 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java
+2026.05.05 14:36:47 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:3: error: unmappable character (0x8D) for encoding windows-1252
+    public synchronized void deposit(int amount) { // synchronized н�?м�?�?н
+                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:3: error: unmappable character (0x81) for encoding windows-1252
+    public synchronized void deposit(int amount) { // synchronized н�?м�?�?н
+                                                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:3: error: unmappable character (0x8D) for encoding windows-1252
+    public synchronized void deposit(int amount) { // synchronized н�?м�?�?н
+                                                                            ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:7: error: unmappable character (0x8D) for encoding windows-1252
+    public synchronized void withdraw(int amount) { // synchronized н�?м�?�?н
+                                                                       ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:7: error: unmappable character (0x81) for encoding windows-1252
+    public synchronized void withdraw(int amount) { // synchronized н�?м�?�?н
+                                                                           ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:7: error: unmappable character (0x8D) for encoding windows-1252
+    public synchronized void withdraw(int amount) { // synchronized н�?м�?�?н
+                                                                             ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:16: error: unmappable character (0x81) for encoding windows-1252
+// Customer2 кла�?�? нь BankAccount2-ыг ашиглахаар өөрчлөгдөнө
+                    ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:16: error: unmappable character (0x81) for encoding windows-1252
+// Customer2 кла�?�? нь BankAccount2-ыг ашиглахаар өөрчлөгдөнө
+                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:38: error: unmappable character (0x81) for encoding windows-1252
+        for (Thread t : customers) t.join(); // Бүх ур�?галыг хүл�?�?х
+                                                            ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:38: error: unmappable character (0x8D) for encoding windows-1252
+        for (Thread t : customers) t.join(); // Бүх ур�?галыг хүл�?�?х
+                                                                               ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation2.java:38: error: unmappable character (0x8D) for encoding windows-1252
+        for (Thread t : customers) t.join(); // Бүх ур�?галыг хүл�?�?х
+                                                                                 ^
+2026.05.05 14:37:02 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java
+2026.05.05 14:37:02 WARN  Running javac-semanticdb failed for file:///C:/Users/User/OneDrive/Documents/Lab10-1/BankSimulation3.java. Output:
+
+2026.05.05 14:37:02 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:03 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:03 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:03 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:03 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:07 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:07 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:07 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:08 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:08 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:08 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:08 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:09 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java
+2026.05.05 14:37:09 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:6: error: unmappable character (0x81) for encoding windows-1252
+        BankAccount2 account = new BankAccount2(); // Өмнөх synchronized дан�?ыг ашиглана
+                                                                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x8D) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                       ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x8D) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x81) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x81) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x8D) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x8D) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                                        ^
+2026.05.05 14:37:34 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:36 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:37:36 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:18 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:6: error: unmappable character (0x81) for encoding windows-1252
+        BankAccount2 account = new BankAccount2(); // Өмнөх synchronized дан�?ыг ашиглана
+                                                                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x8D) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                       ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x8D) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                         ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:13: error: unmappable character (0x81) for encoding windows-1252
+        executor.shutdown(); // Шин�?�?р ажил авахыг зог�?оох
+                                                                          ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x81) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                     ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x8D) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                                      ^
+C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java:14: error: unmappable character (0x8D) for encoding windows-1252
+        while (!executor.isTerminated()) { // Бүх ажил дуу�?ахыг хүл�?�?х
+                                                                                        ^
+2026.05.05 14:38:20 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+2026.05.05 14:38:23 WARN  no build target for: C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java
+2026.05.05 14:38:23 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+May 05, 2026 2:41:55 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.05 14:41:55 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
+May 05, 2026 2:41:56 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.05 14:41:56 INFO  no build target found for C:\Users\User\OneDrive\Documents\Lab10-1\BankSimulation3.java. Using fallback presentation compiler.
